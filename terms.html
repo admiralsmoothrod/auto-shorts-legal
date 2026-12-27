@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Terms of Service for auto-shorts, a private internal tool operated by Admiral Smoothrod.">
+  <title>Terms of Service — auto-shorts</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f6f3;
+      --fg: #1c1b19;
+      --muted: #5c5852;
+      --card: #ffffff;
+      --line: #e4e0d8;
+      --link: #1a4f8b;
+      --link-hover: #0f3460;
+      --accent: #1a4f8b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121417;
+        --fg: #eceae6;
+        --muted: #b0aaa2;
+        --card: #1b1e23;
+        --line: #2e333b;
+        --link: #8eb6ea;
+        --link-hover: #c5dbf7;
+        --accent: #8eb6ea;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 100%; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+    header, main, footer {
+      width: min(42rem, calc(100% - 2rem));
+      margin-left: auto;
+      margin-right: auto;
+    }
+    header {
+      padding: 1.5rem 0 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      margin: 0 0 0.75rem;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand a {
+      color: inherit;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+    }
+    nav a {
+      color: var(--link);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav a:hover, nav a:focus-visible { color: var(--link-hover); text-decoration: underline; }
+    nav a[aria-current="page"] {
+      color: var(--fg);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    main { padding: 1.75rem 0 2.5rem; }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.6rem, 4vw, 2rem);
+      line-height: 1.25;
+      letter-spacing: -0.03em;
+    }
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+    p, li { color: var(--fg); }
+    .lede { font-size: 1.05rem; }
+    .muted { color: var(--muted); }
+    a { color: var(--link); }
+    a:hover, a:focus-visible { color: var(--link-hover); }
+    ul { padding-left: 1.2rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 0.75rem;
+      padding: 1rem 1.1rem;
+      margin: 1.25rem 0;
+    }
+    .card p { margin: 0.35rem 0; }
+    footer {
+      padding: 1rem 0 2rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--link); }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="brand"><a href="./index.html">auto-shorts</a></p>
+    <nav aria-label="Site">
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html" aria-current="page">Terms of Service</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Terms of Service</h1>
+    <p class="muted">Effective December 26, 2026</p>
+    <p class="lede">
+      These Terms of Service apply to <code>auto-shorts</code>, a private internal
+      tool operated by Admiral Smoothrod.
+    </p>
+
+    <h2>Private internal tool</h2>
+    <p>
+      <code>auto-shorts</code> is operated by Admiral Smoothrod for their own
+      content. It is used solely to clip highlights from the owner’s own
+      livestreams and to upload short-form vertical videos to the owner’s own
+      YouTube and Instagram channels. The tool is not offered as a public service
+      and does not provide accounts or features to other users.
+    </p>
+
+    <h2>No warranty</h2>
+    <p>
+      <code>auto-shorts</code> is provided “as is,” without warranties of any kind,
+      express or implied, including merchantability, fitness for a particular
+      purpose, and non-infringement. Use of the tool is at the operator’s own risk.
+    </p>
+
+    <h2>Third-party platform terms</h2>
+    <p>
+      Use of YouTube and Instagram through this tool is subject to the applicable
+      platform terms, including:
+    </p>
+    <ul>
+      <li>
+        YouTube’s Terms of Service:
+        <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>
+      </li>
+      <li>
+        Meta’s Platform Terms:
+        <a href="https://developers.facebook.com/terms/">https://developers.facebook.com/terms/</a>
+      </li>
+    </ul>
+    <p>
+      The operator is responsible for complying with those terms when publishing
+      content through official Google/YouTube and Meta/Instagram APIs.
+    </p>
+
+    <h2>Privacy</h2>
+    <p>
+      Information handling is described in the
+      <a href="./privacy.html">Privacy Policy</a>.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about these Terms of Service may be sent to
+      <a href="mailto:admiralsmoothrod@gmail.com">admiralsmoothrod@gmail.com</a>.
+    </p>
+  </main>
+  <footer>
+    <p>Operated by Admiral Smoothrod. Contact: <a href="mailto:admiralsmoothrod@gmail.com">admiralsmoothrod@gmail.com</a></p>
+  </footer>
+</body>
+</html>

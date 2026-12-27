@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="auto-shorts is a private personal workflow tool used solely by Admiral Smoothrod to clip highlights from their own livestreams and upload short-form vertical videos to their own YouTube and Instagram channels.">
+  <title>auto-shorts — Admiral Smoothrod</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f6f3;
+      --fg: #1c1b19;
+      --muted: #5c5852;
+      --card: #ffffff;
+      --line: #e4e0d8;
+      --link: #1a4f8b;
+      --link-hover: #0f3460;
+      --accent: #1a4f8b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121417;
+        --fg: #eceae6;
+        --muted: #b0aaa2;
+        --card: #1b1e23;
+        --line: #2e333b;
+        --link: #8eb6ea;
+        --link-hover: #c5dbf7;
+        --accent: #8eb6ea;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 100%; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+    header, main, footer {
+      width: min(42rem, calc(100% - 2rem));
+      margin-left: auto;
+      margin-right: auto;
+    }
+    header {
+      padding: 1.5rem 0 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      margin: 0 0 0.75rem;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand a {
+      color: inherit;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+    }
+    nav a {
+      color: var(--link);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav a:hover, nav a:focus-visible { color: var(--link-hover); text-decoration: underline; }
+    nav a[aria-current="page"] {
+      color: var(--fg);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    main { padding: 1.75rem 0 2.5rem; }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.6rem, 4vw, 2rem);
+      line-height: 1.25;
+      letter-spacing: -0.03em;
+    }
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+    p, li { color: var(--fg); }
+    .lede { font-size: 1.05rem; }
+    .muted { color: var(--muted); }
+    a { color: var(--link); }
+    a:hover, a:focus-visible { color: var(--link-hover); }
+    ul { padding-left: 1.2rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 0.75rem;
+      padding: 1rem 1.1rem;
+      margin: 1.25rem 0;
+    }
+    .card p { margin: 0.35rem 0; }
+    footer {
+      padding: 1rem 0 2rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--link); }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="brand"><a href="./index.html">auto-shorts</a></p>
+    <nav aria-label="Site">
+      <a href="./index.html" aria-current="page">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </header>
+  <main>
+    <h1>auto-shorts</h1>
+    <p class="lede">
+      <code>auto-shorts</code> is a private personal workflow tool used solely by
+      Admiral Smoothrod to clip highlights from their own livestreams and upload
+      short-form vertical videos to their own YouTube and Instagram channels via
+      official Google/YouTube and Meta/Instagram APIs.
+    </p>
+    <p>
+      The application is operated only by the owner. It is not offered as a public
+      service and does not onboard other users.
+    </p>
+    <div class="card">
+      <p><strong>Legal</strong></p>
+      <p><a href="./privacy.html">Privacy Policy</a></p>
+      <p><a href="./terms.html">Terms of Service</a></p>
+    </div>
+    <div class="card">
+      <p><strong>Contact</strong></p>
+      <p><a href="mailto:admiralsmoothrod@gmail.com">admiralsmoothrod@gmail.com</a></p>
+    </div>
+  </main>
+  <footer>
+    <p>Operated by Admiral Smoothrod. Contact: <a href="mailto:admiralsmoothrod@gmail.com">admiralsmoothrod@gmail.com</a></p>
+  </footer>
+</body>
+</html>
